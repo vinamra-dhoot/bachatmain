@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='3') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='4') }}">
 </head>
 <body>
   <header class="nav-wrap">
@@ -243,6 +243,50 @@
       </div>
     </section></div>
     </div>
+
+    <!-- Proposed Merchant Resilience Indicator -->
+    <section class="mri-section" id="mri" aria-labelledby="mri-heading">
+      <div class="container">
+        <div class="mri-intro">
+          <h2 id="mri-heading">Introducing the<br><span>Merchant Resilience Indicator.</span></h2>
+          <p>
+            Digital-payment adoption shows us how vendors transact, not whether
+            they can withstand a financial shock. Bachat is exploring the
+            <strong>Merchant Resilience Indicator (MRI)</strong>: a proposed
+            composite measure that looks beyond access to assess everyday
+            financial resilience.
+          </p>
+        </div>
+
+        <div class="mri-grid" aria-label="Four proposed dimensions of financial resilience">
+          <article class="mri-dimension">
+            <span class="mri-number" aria-hidden="true">01</span>
+            <h3>Savings</h3>
+            <p>The ability to build a buffer for unexpected expenses.</p>
+          </article>
+          <article class="mri-dimension">
+            <span class="mri-number" aria-hidden="true">02</span>
+            <h3>Income</h3>
+            <p>The level and reliability of everyday earnings.</p>
+          </article>
+          <article class="mri-dimension">
+            <span class="mri-number" aria-hidden="true">03</span>
+            <h3>Digital usage</h3>
+            <p>How frequently digital payments are used in business.</p>
+          </article>
+          <article class="mri-dimension">
+            <span class="mri-number" aria-hidden="true">04</span>
+            <h3>Confidence</h3>
+            <p>Trust and comfort in using digital financial tools.</p>
+          </article>
+        </div>
+
+        <p class="mri-caveat">
+          A proposed research framework, not a validated score. Indicator selection,
+          weighting, and empirical testing are planned next steps.
+        </p>
+      </div>
+    </section>
 
     <section class="closing">
       <div class="container closing-inner">
